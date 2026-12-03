@@ -1,0 +1,8 @@
+_pycache_/
+*.pyc
+.vscode/
+raw_orders.csv
+category_summary.csv
+clean_orders.csv
+insert_orders.sql
+gen_orders_sql.py
